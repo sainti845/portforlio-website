@@ -1,0 +1,53 @@
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #ffffff;
+}
+
+.loader-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 90vw;
+}
+
+.loader-signature {
+  height: 4.5rem;
+  width: auto;
+  max-width: min(420px, 90vw);
+  object-fit: contain;
+  animation: loaderPulse 1.2s ease-in-out infinite;
+}
+
+@keyframes loaderPulse {
+  0%,
+  100% {
+    opacity: 0.8;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.loader-bar {
+  height: 4px;
+  width: min(200px, 50vw);
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #ff8000 0%, #ffa64d 50%, #ff8000 100%);
+  background-size: 200% 100%;
+  animation: loaderShimmer 1s linear infinite;
+}
+
+@keyframes loaderShimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
