@@ -25,13 +25,13 @@ const ProfileHead = () => {
             /></div>
           </div>
           <div className="text-xl mt-2">
-            Software Engineer @ koolio.ai
+            Software Development Engineer I @ AirIQ B2B Online
           </div>
           <div className="text-lg mt-4">
-            Software Engineer with experience across frontend and backend, building responsive, user-focused
-            applications using React, Redux, and JavaScript, along with backend systems and databases. Strong in
-            data structures and algorithms (5★ on CodeChef) and passionate about solving complex problems and
-            turning ideas into scalable, real-world products.
+            Software engineer with 3+ years of experience, primarily backend. Built Go microservices and
+            Saga-orchestrated booking workflows for airline distribution (GDS/NDC/LCC), along with real-time
+            collaboration systems. Owned business-critical logic such as commission calculation, with a focus on
+            reliability, third-party integrations, and problem solving (5★ on CodeChef).
           </div>
           <div className='mt-6 '>
             <a

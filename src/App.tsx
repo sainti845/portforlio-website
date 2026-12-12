@@ -26,8 +26,8 @@ function App() {
         <div id="passion">
           <div className=' container flex flex-wrap px-4 pt-2 mx-auto text-xl'>Hobbies:</div>
           <div className=' container flex flex-wrap px-4 pt-2 mx-auto pb-8'>
-            Outside of work, I enjoy adventure activities like trekking and rafting, and I've recently started
-            exploring surfing. I also love going for a run every day, and spending time reading and writing.
+            Outside of work, I enjoy swimming, travelling, and adventure activities like trekking, rafting, and
+            surfing. I also love going for a run every day, and spending time reading and writing.
           </div>
         </div>
         <div className="text-center mt-10 mb-8 py-6 px-4 text-neutral-700">
