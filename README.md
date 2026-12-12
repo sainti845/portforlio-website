@@ -2,7 +2,7 @@
 
 Welcome to my portfolio! I'm Ayush Kapruwan, a Frontend React Developer with a passion for crafting seamless, user-friendly web experiences. Whether it's building dynamic apps or designing intuitive interfaces, I’m all about creating value through code. Let’s dive in!
 
-link @ https://ayushkapruwan.vercel.app/
+link @ https://ayush-kapruwan.netlify.app/
 
 ## 🌟 What I Bring to the Table
 
